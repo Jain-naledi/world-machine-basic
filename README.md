@@ -74,3 +74,4 @@ It was renamed to Node Settings and moved to the top of the Layout menu. The def
 World Machine is a trademark of its respective developer, QuadSpinner. This page describes the Basic edition of the Windows desktop application and is maintained independently of the vendor.
 
 <!-- m:3ed1b71317 -->
+
